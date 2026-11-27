@@ -669,7 +669,7 @@ const file_api_hydrakv_proto_rawDesc = "" +
 	"\x06Delete\x12\x16.hydrakv.DeleteRequest\x1a\x17.hydrakv.DeleteResponse2\xb3\x01\n" +
 	"\vRaftService\x12N\n" +
 	"\vRequestVote\x12\x1e.hydrakv.RequestVoteRPCRequest\x1a\x1f.hydrakv.RequestVoteRPCResponse\x12T\n" +
-	"\rAppendEntries\x12 .hydrakv.AppendEntriesRPCRequest\x1a!.hydrakv.AppendEntriesRPCResponseB1Z/github.com/your-github-username/hydrakv/api;apib\x06proto3"
+	"\rAppendEntries\x12 .hydrakv.AppendEntriesRPCRequest\x1a!.hydrakv.AppendEntriesRPCResponseB=Z;github.com/bheemacharlavishnupriya2309-blip/HydraKV/api;apib\x06proto3"
 
 var (
 	file_api_hydrakv_proto_rawDescOnce sync.Once

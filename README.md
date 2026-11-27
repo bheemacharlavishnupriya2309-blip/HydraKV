@@ -103,7 +103,7 @@ Requirements:
 Clone the repository and enter the project directory:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/bheemacharlavishnupriya2309-blip/HydraKV.git
 cd HydraKV
 ```
 

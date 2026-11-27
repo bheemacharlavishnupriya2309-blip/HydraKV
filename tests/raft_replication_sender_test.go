@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/your-github-username/hydrakv/api"
-	"github.com/your-github-username/hydrakv/internal/raft"
+	"github.com/bheemacharlavishnupriya2309-blip/HydraKV/api"
+	"github.com/bheemacharlavishnupriya2309-blip/HydraKV/internal/raft"
 	"google.golang.org/grpc"
 )
 

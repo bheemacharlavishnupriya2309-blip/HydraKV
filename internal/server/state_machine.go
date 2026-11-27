@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/your-github-username/hydrakv/internal/raft"
-	"github.com/your-github-username/hydrakv/internal/storage"
+	"github.com/bheemacharlavishnupriya2309-blip/HydraKV/internal/raft"
+	"github.com/bheemacharlavishnupriya2309-blip/HydraKV/internal/storage"
 )
 
 type raftCommand struct {

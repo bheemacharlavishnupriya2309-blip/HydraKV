@@ -3,7 +3,7 @@ syntax = "proto3";
 
 package hydrakv;
 
-option go_package = "github.com/your-github-username/hydrakv/api;api";
+option go_package = "github.com/bheemacharlavishnupriya2309-blip/HydraKV/api;api";
 
 // Existing client-server API.
 service HydraKV {

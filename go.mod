@@ -1,4 +1,4 @@
-module github.com/your-github-username/hydrakv
+module github.com/bheemacharlavishnupriya2309-blip/HydraKV
 
 go 1.26.8
 

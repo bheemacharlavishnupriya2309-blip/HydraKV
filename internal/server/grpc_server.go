@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"sync"
 
-	"github.com/your-github-username/hydrakv/api"
-	"github.com/your-github-username/hydrakv/internal/raft"
-	"github.com/your-github-username/hydrakv/internal/storage"
+	"github.com/bheemacharlavishnupriya2309-blip/HydraKV/api"
+	"github.com/bheemacharlavishnupriya2309-blip/HydraKV/internal/raft"
+	"github.com/bheemacharlavishnupriya2309-blip/HydraKV/internal/storage"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )
