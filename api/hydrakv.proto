@@ -1,0 +1,80 @@
+
+syntax = "proto3";
+
+package hydrakv;
+
+option go_package = "github.com/your-github-username/hydrakv/api;api";
+
+// Existing client-server API.
+service HydraKV {
+  rpc Put(PutRequest) returns (PutResponse);
+  rpc Get(GetRequest) returns (GetResponse);
+  rpc Delete(DeleteRequest) returns (DeleteResponse);
+}
+
+// New Raft communication API.
+service RaftService {
+  rpc RequestVote(RequestVoteRPCRequest) returns (RequestVoteRPCResponse);
+  rpc AppendEntries(AppendEntriesRPCRequest) returns (AppendEntriesRPCResponse);
+}
+
+message PutRequest {
+  string key = 1;
+  string value = 2;
+}
+
+message PutResponse {
+  string message = 1;
+}
+
+message GetRequest {
+  string key = 1;
+}
+
+message GetResponse {
+  string value = 1;
+  bool found = 2;
+}
+
+message DeleteRequest {
+  string key = 1;
+}
+
+message DeleteResponse {
+  string message = 1;
+}
+
+// Raft election messages.
+message RequestVoteRPCRequest {
+  int32 term = 1;
+  int32 candidate_id = 2;
+  int32 last_log_index = 3;
+  int32 last_log_term = 4;
+}
+
+message RequestVoteRPCResponse {
+  int32 term = 1;
+  bool vote_granted = 2;
+}
+
+// Raft log entry.
+message RaftLogEntry {
+  int32 index = 1;
+  int32 term = 2;
+  string command = 3;
+}
+
+// Raft log replication messages.
+message AppendEntriesRPCRequest {
+  int32 term = 1;
+  int32 leader_id = 2;
+  int32 prev_log_index = 3;
+  int32 prev_log_term = 4;
+  repeated RaftLogEntry entries = 5;
+  int32 leader_commit = 6;
+}
+
+message AppendEntriesRPCResponse {
+  int32 term = 1;
+  bool success = 2;
+}

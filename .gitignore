@@ -1,0 +1,17 @@
+# Runtime database files
+data/
+
+# Generated test database files
+tests/data/
+
+# Go build outputs
+*.exe
+*.test
+*.out
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
